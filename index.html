@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add an item | StockLite</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+      <rect width="36" height="36" rx="10" fill="#14644e"/>
+      <path d="M8 12.5 18 7l10 5.5V24l-10 5-10-5zM8 12.5 18 18l10-5.5M18 18v11M13 10l10 5.3v4" fill="none" stroke="white" stroke-width="1.7" stroke-linejoin="round"/>
+    </svg>StockLite
+  </header>
+  <main>
+    <form novalidate>
+      <h1>Add an item</h1>
+      <p>Record a new entry in your inventory.</p>
+      <label for="name">Item name</label>
+      <input id="name" required placeholder="e.g. USB-C cable" aria-describedby="name-error">
+      <small id="name-error"></small>
+      <label for="quantity">Quantity</label>
+      <div class="stepper">
+        <button type="button" id="minus" aria-label="Decrease quantity">−</button>
+        <input id="quantity" inputmode="numeric" required value="1" aria-describedby="quantity-error">
+        <button type="button" id="plus" aria-label="Increase quantity">+</button>
+      </div>
+      <small id="quantity-error"></small>
+      <button id="save">Add item</button>
+      <div role="status" id="status"></div>
+    </form>
+    <section>
+      <h2>Recently added</h2>
+      <p id="empty">Loading entries…</p>
+      <ul></ul>
+    </section>
+  </main>
+</body>
+</html>

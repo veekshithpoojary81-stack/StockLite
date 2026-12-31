@@ -1,0 +1,26 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f4f6f2; color: #182f28; font: 16px/1.5 "Segoe UI", sans-serif }
+header, main { width: min(500px, 92%); margin: auto }
+header { display: flex; align-items: center; gap: 10px; padding: 6vh 0 24px; font-size: 22px; font-weight: 700; letter-spacing: -.7px }
+form { background: white; border: 1px solid #dfe5df; padding: clamp(20px,5vw,36px); border-radius: 20px; box-shadow: 0 6px 20px #18352908 }
+h1,h2,p,ul { margin: 0; padding: 0 }
+h1 { font-size: 30px; letter-spacing: -1px }
+p { color: #586960; font-size: 15px }
+label { display: block; margin: 22px 0 7px; font-size: 14px; font-weight: 600 }
+input,button { font: inherit; border-radius: 10px; height: 48px; color: inherit }
+input { min-width: 0; width: 100%; border: 1px solid #bdcbc5; padding: 0 14px }
+input[aria-invalid=true] { border-color: #af3828 }
+button { cursor: pointer; border: none; background: #edf4ef; font-size: 22px; color: #14644e }
+button:hover { filter: brightness(.94) }
+button:disabled { opacity: .65; cursor: wait }
+:focus-visible { outline: 3px solid #5e9988; outline-offset: 2px }
+.stepper { display: grid; grid-template-columns: 48px 1fr 48px; gap: 8px }
+#quantity { text-align: center }
+#save { margin-top: 28px; width: 100%; background: #14644e; color: white; font-size: 16px; font-weight: 600 }
+#status:not(:empty),small:not(:empty) { display: block; margin-top: 8px; font-size: 14px; overflow-wrap: anywhere }
+#status { color: #14644e }
+small,#status.error { color: #a12d20 }
+section { margin: 28px 4px 48px }
+h2 { font-size: 18px; margin-bottom: 8px }
+li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #dbe3db; overflow-wrap: anywhere }
+strong { background: #deede4; padding: 3px 12px; border-radius: 20px; font-size: 14px; color: #145440 }
